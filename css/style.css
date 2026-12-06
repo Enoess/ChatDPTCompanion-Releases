@@ -305,6 +305,10 @@ section {
   gap: 1.5rem;
 }
 
+.features-grid.wakfuping-features {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .feature-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -587,6 +591,10 @@ section {
   }
 
   .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid.wakfuping-features {
     grid-template-columns: 1fr;
   }
 
