@@ -657,3 +657,74 @@ section {
 #wakfuping .product-header .section-title {
   font-size: 2.6rem;
 }
+
+/* --- Page d'accueil : choix de l'outil --- */
+.hub {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 7rem 0 4rem;
+  background: radial-gradient(ellipse at top, var(--cyan-glow), transparent 60%), var(--bg-primary);
+}
+
+.hub-title {
+  font-size: 3rem;
+}
+
+.hub .accent,
+.tool-card .accent {
+  color: var(--cyan);
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.5rem 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.tool-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan-dim);
+  background: var(--bg-card-hover);
+}
+
+.tool-logo {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 1.25rem;
+  border-radius: 14px;
+  box-shadow: 0 0 40px var(--cyan-glow);
+}
+
+.tool-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.tool-card p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.tool-cta {
+  color: var(--cyan);
+  font-weight: 600;
+}

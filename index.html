@@ -3,344 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ChatDPT Companion - DPT Meter for Wakfu</title>
+  <title>Wakfu Companion - Outils pour Wakfu</title>
   <link rel="icon" href="assets/favicon.ico">
-  <meta name="description" content="Overlay DPT en temps réel pour Wakfu. Analysez les performances de combat de votre groupe sans modification des fichiers du jeu.">
+  <meta name="description" content="Des outils gratuits pour Wakfu : compteur de dégâts en temps réel et alertes de mentions dans le chat.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Navbar -->
   <nav class="navbar">
     <div class="navbar-inner">
-      <a href="#" class="navbar-brand">
-        <img src="assets/logo.png" alt="ChatDPT Companion">
-        <span>ChatDPT Companion</span>
+      <a href="index.html" class="navbar-brand">
+        <img src="assets/logo.png" alt="Wakfu Companion">
+        <span>Wakfu Companion</span>
       </a>
       <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">&#9776;</button>
       <ul class="navbar-links" id="navbar-links">
-        <li><a href="#features" data-fr>Fonctionnalités</a><a href="#features" data-en>Features</a><a href="#features" data-es>Funciones</a><a href="#features" data-pt>Funcionalidades</a></li>
-        <li><a href="#how-it-works" data-fr>Comment ça marche</a><a href="#how-it-works" data-en>How it works</a><a href="#how-it-works" data-es>Cómo funciona</a><a href="#how-it-works" data-pt>Como funciona</a></li>
-        <li><a href="#wakfuping">WakfuPing</a></li>
-        <li><a href="#download" data-fr>Télécharger</a><a href="#download" data-en>Download</a><a href="#download" data-es>Descargar</a><a href="#download" data-pt>Baixar</a></li>
+        <li><a href="dpsmeter.html">ChatDPT Companion</a></li>
+        <li><a href="wakfuping.html">WakfuPing</a></li>
         <li><button class="lang-toggle" id="lang-toggle">EN</button></li>
       </ul>
     </div>
   </nav>
 
-  <!-- Hero Background (fixed) -->
-  <div class="hero-bg"></div>
-
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <div class="hero-content">
-      <img src="assets/logo.png" alt="ChatDPT Companion" class="hero-logo">
-      <h1 data-fr>ChatDPT <span>Companion</span></h1>
-      <h1 data-en>ChatDPT <span>Companion</span></h1>
-      <h1 data-es>ChatDPT <span>Companion</span></h1>
-      <h1 data-pt>ChatDPT <span>Companion</span></h1>
-      <p class="tagline" data-fr>Overlay DPT en temps réel pour Wakfu. Analysez les performances de combat de votre groupe, tour par tour.</p>
-      <p class="tagline" data-en>Real-time DPT overlay for Wakfu. Analyze your group's combat performance, turn by turn.</p>
-      <p class="tagline" data-es>Overlay DPT en tiempo real para Wakfu. Analiza el rendimiento de combate de tu grupo, turno a turno.</p>
-      <p class="tagline" data-pt>Overlay DPT em tempo real para Wakfu. Analise o desempenho de combate do seu grupo, turno a turno.</p>
-    </div>
-  </section>
-
-  <!-- Hero actions (fixed, clickable) -->
-  <div class="hero-actions-fixed">
-    <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-fr>&#11015; Télécharger v1.1.1</a>
-    <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-en>&#11015; Download v1.1.1</a>
-    <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-es>&#11015; Descargar v1.1.1</a>
-    <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-pt>&#11015; Baixar v1.1.1</a>
-  </div>
-
-  <!-- Features -->
-  <section id="features">
+  <section id="tools" class="hub">
     <div class="section-inner">
-      <h2 class="section-title" data-fr>Fonctionnalités</h2>
-      <h2 class="section-title" data-en>Features</h2>
-      <h2 class="section-title" data-es>Funciones</h2>
-      <h2 class="section-title" data-pt>Funcionalidades</h2>
-      <p class="section-subtitle" data-fr>Tout ce dont vous avez besoin pour optimiser vos combats Wakfu.</p>
-      <p class="section-subtitle" data-en>Everything you need to optimize your Wakfu combats.</p>
-      <p class="section-subtitle" data-es>Todo lo que necesitas para optimizar tus combates en Wakfu.</p>
-      <p class="section-subtitle" data-pt>Tudo o que você precisa para otimizar seus combates no Wakfu.</p>
+      <h1 class="section-title hub-title">Wakfu <span class="accent">Companion</span></h1>
+      <p class="section-subtitle" data-fr>Des outils gratuits pour Wakfu, sans modification des fichiers du jeu. Choisissez le vôtre.</p>
+      <p class="section-subtitle" data-en>Free tools for Wakfu, with no changes to game files. Pick yours.</p>
+      <p class="section-subtitle" data-es>Herramientas gratuitas para Wakfu, sin modificar los archivos del juego. Elige la tuya.</p>
+      <p class="section-subtitle" data-pt>Ferramentas gratuitas para Wakfu, sem modificar os arquivos do jogo. Escolha a sua.</p>
 
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">&#128293;</div>
-          <h3 data-fr>DPT en temps réel</h3>
-          <h3 data-en>Real-time DPT</h3>
-          <h3 data-es>DPT en tiempo real</h3>
-          <h3 data-pt>DPT em tempo real</h3>
-          <p data-fr>Calcul des dégâts par tour basé sur le combat au tour par tour de Wakfu. Les stats se mettent à jour instantanément.</p>
-          <p data-en>Damage-per-turn calculation based on Wakfu's turn-based combat. Stats update instantly.</p>
-          <p data-es>Cálculo de daño por turno basado en el combate por turnos de Wakfu. Las estadísticas se actualizan al instante.</p>
-          <p data-pt>Cálculo de dano por turno baseado no combate por turnos do Wakfu. As estatísticas são atualizadas instantaneamente.</p>
-        </div>
+      <div class="tool-grid">
+        <a class="tool-card" href="dpsmeter.html">
+          <img src="assets/logo.png" alt="ChatDPT Companion" class="tool-logo">
+          <h2>ChatDPT <span class="accent">Companion</span></h2>
+          <p data-fr>Overlay DPT en temps réel : analysez les performances de combat de votre groupe, tour par tour.</p>
+          <p data-en>Real-time DPT overlay: analyze your group's combat performance, turn by turn.</p>
+          <p data-es>Overlay DPT en tiempo real: analiza el rendimiento de combate de tu grupo, turno a turno.</p>
+          <p data-pt>Overlay DPT em tempo real: analise o desempenho de combate do seu grupo, turno a turno.</p>
+          <span class="tool-cta" data-fr>Découvrir &rarr;</span>
+          <span class="tool-cta" data-en>Discover &rarr;</span>
+          <span class="tool-cta" data-es>Descubrir &rarr;</span>
+          <span class="tool-cta" data-pt>Descobrir &rarr;</span>
+        </a>
 
-        <div class="feature-card">
-          <div class="feature-icon">&#128065;</div>
-          <h3 data-fr>Overlay transparent</h3>
-          <h3 data-en>Transparent overlay</h3>
-          <h3 data-es>Overlay transparente</h3>
-          <h3 data-pt>Overlay transparente</h3>
-          <p data-fr>Fenêtre toujours visible au-dessus du jeu, sans intercepter les clics pendant les combats. Déplaçable et redimensionnable.</p>
-          <p data-en>Always-on-top window over the game, click-through during combat. Draggable and resizable.</p>
-          <p data-es>Ventana siempre visible sobre el juego, clics atravesados durante el combate. Arrastrable y redimensionable.</p>
-          <p data-pt>Janela sempre visível sobre o jogo, cliques atravessados durante o combate. Arrastável e redimensionável.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#10024;</div>
-          <h3 data-fr>Répartition par élément</h3>
-          <h3 data-en>Element breakdown</h3>
-          <h3 data-es>Desglose por elemento</h3>
-          <h3 data-pt>Detalhamento por elemento</h3>
-          <p data-fr>Suivez vos dégâts par élément (Feu, Eau, Terre, Air) pour optimiser votre build et votre stuff.</p>
-          <p data-en>Track your damage by element (Fire, Water, Earth, Air) to optimize your build and gear.</p>
-          <p data-es>Sigue tus daños por elemento (Fuego, Agua, Tierra, Aire) para optimizar tu build y equipo.</p>
-          <p data-pt>Acompanhe seu dano por elemento (Fogo, Água, Terra, Ar) para otimizar seu build e equipamento.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#9881;</div>
-          <h3 data-fr>Configuration simple</h3>
-          <h3 data-en>Simple setup</h3>
-          <h3 data-es>Configuración sencilla</h3>
-          <h3 data-pt>Configuração simples</h3>
-          <p data-fr>Renseignez votre pseudo et ceux de votre groupe. Le fichier de log est détecté automatiquement.</p>
-          <p data-en>Enter your character name and your group members. The log file is auto-detected.</p>
-          <p data-es>Ingresa el nombre de tu personaje y los de tu grupo. El archivo de registro se detecta automáticamente.</p>
-          <p data-pt>Digite o nome do seu personagem e os de seu grupo. O arquivo de log é detectado automaticamente.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#9000;</div>
-          <h3 data-fr>Raccourcis clavier</h3>
-          <h3 data-en>Keyboard shortcuts</h3>
-          <h3 data-es>Atajos de teclado</h3>
-          <h3 data-pt>Atalhos de teclado</h3>
-          <p data-fr>Raccourcis clavier configurables pour masquer/afficher la fenêtre, empecher d'intercepter les clics ou non, terminer la capture d'un combat ou réinitialiser la capture. Contrôlez l'overlay sans quitter le jeu.</p>
-          <p data-en>Configurable keyboard shortcuts to show/hide the window, toggle click-through, end combat capture or reset stats. Control the overlay without leaving the game.</p>
-          <p data-es>Atajos de teclado configurables para mostrar/ocultar la ventana, activar/desactivar clics a través, finalizar la captura de combate o restablecer estadísticas. Controla el overlay sin salir del juego.</p>
-          <p data-pt>Atalhos de teclado configuráveis para mostrar/esconder a janela, ativar/desativar cliques através, finalizar captura de combate ou redefinir estatísticas. Controle o overlay sem sair do jogo.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#128737;</div>
-          <h3 data-fr>100% légal</h3>
-          <h3 data-en>100% compliant</h3>
-          <h3 data-es>100% legal</h3>
-          <h3 data-pt>100% legal</h3>
-          <p data-fr>Aucune modification des fichiers du jeu. Lecture seule des logs. Aucun risque de ban.</p>
-          <p data-en>No game file modification. Read-only log parsing. Zero ban risk.</p>
-          <p data-es>Sin modificación de archivos del juego. Solo lectura de registros. Cero riesgo de baneo.</p>
-          <p data-pt>Sem modificação de arquivos do jogo. Leitura apenas de logs. Zero risco de ban.</p>
-        </div>
-      </div>
-
-      <div class="screenshots-grid" style="margin-top:3rem;">
-        <div class="screenshot-card" onclick="openLightbox(this)">
-          <img src="assets/configpanel.png" alt="Configuration window">
-          <div class="caption" data-fr>Fenêtre de configuration pour enregistrer son groupe de jeu avant de démarrer le calculs de vos dégâts.</div>
-          <div class="caption" data-en>Configuration window to set up your game group before starting damage tracking.</div>
-          <div class="caption" data-es>Ventana de configuración para registrar tu grupo de juego antes de comenzar el cálculo de daños.</div>
-          <div class="caption" data-pt>Janela de configuração para registrar seu grupo de jogo antes de iniciar o cálculo de danos.</div>
-        </div>
-
-        <div class="screenshot-card" onclick="openLightbox(this)">
-          <img src="assets/dmgdetails.png" alt="Element damage breakdown">
-          <div class="caption" data-fr>Overlay en combat — DPT, classement des joueurs et détail des dégâts par élément, soin et armure</div>
-          <div class="caption" data-en>In-combat overlay — DPT, player ranking and detailed damage, healing and armor breakdown by element</div>
-          <div class="caption" data-es>Overlay en combate — DPT, clasificación de jugadores y desglose detallado de daño, curación y armadura por elemento</div>
-          <div class="caption" data-pt>Overlay em combate — DPT, ranking de jogadores e detalhamento de dano, cura e armadura por elemento</div>
-        </div>
-
-        <div class="screenshot-card" onclick="openLightbox(this)">
-          <img src="assets/historicpanel.png" alt="Combat history">
-          <div class="caption" data-fr>Historique des combats — Consultez les détails de chaque combat passé : durée, dégâts infligés, soins prodigués et répartition par élément.</div>
-          <div class="caption" data-en>Combat history — Review details of each past fight: duration, damage dealt, healing done and element breakdown.</div>
-          <div class="caption" data-es>Historial de combates — Consulta los detalles de cada combate pasado: duración, daño infligido, curación realizada y desglose por elemento.</div>
-          <div class="caption" data-pt>Histórico de combates — Consulte os detalhes de cada combate anterior: duração, dano causado, cura realizada e detalhamento por elemento.</div>
-        </div>
+        <a class="tool-card" href="wakfuping.html">
+          <img src="assets/wakfuping.png" alt="WakfuPing" class="tool-logo">
+          <h2>Wakfu<span class="accent">Ping</span></h2>
+          <p data-fr>Une notification Windows dès que quelqu'un vous mentionne avec @ dans le chat, même jeu en arrière-plan.</p>
+          <p data-en>A Windows notification as soon as someone @mentions you in chat, even with the game in the background.</p>
+          <p data-es>Una notificación de Windows en cuanto alguien te menciona con @ en el chat, incluso con el juego en segundo plano.</p>
+          <p data-pt>Uma notificação do Windows assim que alguém mencionar você com @ no chat, mesmo com o jogo em segundo plano.</p>
+          <span class="tool-cta" data-fr>Découvrir &rarr;</span>
+          <span class="tool-cta" data-en>Discover &rarr;</span>
+          <span class="tool-cta" data-es>Descubrir &rarr;</span>
+          <span class="tool-cta" data-pt>Descobrir &rarr;</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <img src="" alt="Screenshot" id="lightbox-img">
-  </div>
-
-  <!-- How It Works -->
-  <section id="how-it-works">
-    <div class="section-inner">
-      <h2 class="section-title" data-fr>Comment ça marche</h2>
-      <h2 class="section-title" data-en>How it works</h2>
-      <h2 class="section-title" data-es>Cómo funciona</h2>
-      <h2 class="section-title" data-pt>Como funciona</h2>
-      <p class="section-subtitle" data-fr>Trois étapes simples pour suivre votre DPT.</p>
-      <p class="section-subtitle" data-en>Three simple steps to start tracking your DPT.</p>
-      <p class="section-subtitle" data-es>Tres simples pasos para comenzar a rastrear tu DPT.</p>
-      <p class="section-subtitle" data-pt>Três passos simples para começar a rastrear seu DPT.</p>
-
-      <div class="steps">
-        <div class="step">
-          <div class="step-number">1</div>
-          <h3 data-fr>Configurez votre groupe</h3>
-          <h3 data-en>Set up your group</h3>
-          <h3 data-es>Configura tu grupo</h3>
-          <h3 data-pt>Configure seu grupo</h3>
-          <p data-fr>Renseignez votre pseudo et ceux des membres de votre groupe dans la fenêtre de configuration.</p>
-          <p data-en>Enter your character name and your group members in the configuration window.</p>
-          <p data-es>Ingresa el nombre de tu personaje y los de los miembros de tu grupo en la ventana de configuración.</p>
-          <p data-pt>Digite o nome do seu personagem e os dos membros do seu grupo na janela de configuração.</p>
-        </div>
-
-        <div class="step">
-          <div class="step-number">2</div>
-          <h3 data-fr>Lancez Wakfu</h3>
-          <h3 data-en>Launch Wakfu</h3>
-          <h3 data-es>Inicia Wakfu</h3>
-          <h3 data-pt>Inicie o Wakfu</h3>
-          <p data-fr>ChatDPT détecte automatiquement le jeu et commence à lire les logs de combat.</p>
-          <p data-en>ChatDPT auto-detects the game and starts reading combat logs.</p>
-          <p data-es>ChatDPT detecta automáticamente el juego y comienza a leer los registros de combate.</p>
-          <p data-pt>ChatDPT detecta automaticamente o jogo e começa a ler os logs de combate.</p>
-        </div>
-
-        <div class="step">
-          <div class="step-number">3</div>
-          <h3 data-fr>Combattez !</h3>
-          <h3 data-en>Fight!</h3>
-          <h3 data-es>¡Combate!</h3>
-          <h3 data-pt>Lute!</h3>
-          <p data-fr>L'overlay affiche les DPT de chaque joueur en temps réel. La couronne va au meilleur joueur.</p>
-          <p data-en>The overlay shows each player's DPT in real time. The crown goes to the top performer.</p>
-          <p data-es>El overlay muestra el DPT de cada jugador en tiempo real. La corona va al mejor jugador.</p>
-          <p data-pt>O overlay mostra o DPT de cada jogador em tempo real. A coroa vai para o melhor jogador.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WakfuPing -->
-  <section id="wakfuping">
-    <div class="section-inner">
-      <div class="product-header">
-        <span class="product-badge" data-fr>Un autre outil</span>
-        <span class="product-badge" data-en>Another tool</span>
-        <span class="product-badge" data-es>Otra herramienta</span>
-        <span class="product-badge" data-pt>Outra ferramenta</span>
-        <img src="assets/wakfuping.png" alt="WakfuPing" class="product-logo">
-        <h2 class="section-title">Wakfu<span class="accent">Ping</span></h2>
-      <p class="section-subtitle" data-fr>Un second outil, du même auteur : soyez prévenu quand on vous mentionne dans le chat.</p>
-      <p class="section-subtitle" data-en>A second tool by the same author: get notified when someone mentions you in chat.</p>
-      <p class="section-subtitle" data-es>Una segunda herramienta del mismo autor: recibe un aviso cuando te mencionen en el chat.</p>
-      <p class="section-subtitle" data-pt>Uma segunda ferramenta do mesmo autor: seja avisado quando mencionarem você no chat.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">&#128276;</div>
-          <h3 data-fr>Notification Windows</h3>
-          <h3 data-en>Windows notification</h3>
-          <h3 data-es>Notificación de Windows</h3>
-          <h3 data-pt>Notificação do Windows</h3>
-          <p data-fr>Une notification et un son dès que quelqu'un écrit @VotrePseudo, même si le jeu n'est pas au premier plan.</p>
-          <p data-en>A notification and a sound as soon as someone writes @YourName, even when the game is not in the foreground.</p>
-          <p data-es>Una notificación y un sonido en cuanto alguien escribe @TuNombre, incluso si el juego no está en primer plano.</p>
-          <p data-pt>Uma notificação e um som assim que alguém escrever @SeuNome, mesmo com o jogo em segundo plano.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#127919;</div>
-          <h3 data-fr>Mentions partielles</h3>
-          <h3 data-en>Partial mentions</h3>
-          <h3 data-es>Menciones parciales</h3>
-          <h3 data-pt>Menções parciais</h3>
-          <p data-fr>@Nos suffit pour mentionner « Nos Phore ». Plusieurs pseudos, multi-compte et anti-spam intégrés.</p>
-          <p data-en>@Nos is enough to mention "Nos Phore". Multiple names, multi-account and anti-spam built in.</p>
-          <p data-es>@Nos basta para mencionar a "Nos Phore". Varios nombres, multicuenta y antispam integrados.</p>
-          <p data-pt>@Nos basta para mencionar "Nos Phore". Vários nomes, multiconta e antispam integrados.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">&#128274;</div>
-          <h3 data-fr>Lecture seule</h3>
-          <h3 data-en>Read-only</h3>
-          <h3 data-es>Solo lectura</h3>
-          <h3 data-pt>Somente leitura</h3>
-          <p data-fr>Choix des canaux surveillés par cases à cocher. Seul le log du chat est lu : aucune donnée n'est envoyée.</p>
-          <p data-en>Pick the watched channels with checkboxes. Only the chat log is read: no data is sent anywhere.</p>
-          <p data-es>Elige los canales vigilados con casillas. Solo se lee el registro del chat: no se envía ningún dato.</p>
-          <p data-pt>Escolha os canais vigiados com caixas de seleção. Só o log do chat é lido: nenhum dado é enviado.</p>
-        </div>
-      </div>
-
-      <div class="download-box wakfuping-download">
-        <h3 data-fr>Télécharger WakfuPing</h3>
-        <h3 data-en>Download WakfuPing</h3>
-        <h3 data-es>Descargar WakfuPing</h3>
-        <h3 data-pt>Baixar WakfuPing</h3>
-        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-fr>&#11015; Télécharger v0.1.0 (.zip)</a>
-        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-en>&#11015; Download v0.1.0 (.zip)</a>
-        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-es>&#11015; Descargar v0.1.0 (.zip)</a>
-        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-pt>&#11015; Baixar v0.1.0 (.zip)</a>
-        <div class="prereqs">
-          <span data-fr>Prérequis :</span>
-          <span data-en>Requirements:</span>
-          <span data-es>Requisitos:</span>
-          <span data-pt>Requisitos:</span>
-          <code>Windows 10/11</code> · <code>.NET 8 Desktop Runtime</code>
-        </div>
-        <div class="prereqs">
-          <span data-fr>Décompressez le .zip puis lancez WakfuPing.exe.</span>
-          <span data-en>Unzip, then run WakfuPing.exe.</span>
-          <span data-es>Descomprime el .zip y ejecuta WakfuPing.exe.</span>
-          <span data-pt>Descompacte o .zip e execute WakfuPing.exe.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Download -->
-  <section id="download">
-    <div class="section-inner">
-      <div class="download-box">
-        <h3 data-fr>Télécharger ChatDPT Companion</h3>
-        <h3 data-en>Download ChatDPT Companion</h3>
-        <h3 data-es>Descargar ChatDPT Companion</h3>
-        <h3 data-pt>Baixar ChatDPT Companion</h3>
-        <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-fr>&#11015; Télécharger v1.1.1</a>
-        <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-en>&#11015; Download v1.1.1</a>
-        <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-es>&#11015; Descargar v1.1.1</a>
-        <a href="https://github.com/Enoess/ChatDPTCompanion-Releases/releases/download/v1.1.1/ChatDPTCompanion-1.1.1-Setup.exe" class="btn btn-primary" data-pt>&#11015; Baixar v1.1.1</a>
-        <div class="prereqs">
-          <span data-fr>Prérequis :</span>
-          <span data-en>Requirements:</span>
-          <span data-es>Requisitos:</span>
-          <span data-pt>Requisitos:</span>
-          <code>Windows 10/11</code> · <code>.NET 8 Runtime</code>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer-inner">
-      <span class="footer-copy">ChatDPT Companion © 2026 — Développé par <strong>Noskro</strong></span>
-      <ul class="footer-links">
-        <li><a href="#features" data-fr>Fonctionnalités</a><a href="#features" data-en>Features</a><a href="#features" data-es>Funciones</a><a href="#features" data-pt>Funcionalidades</a></li>
-        <li><a href="#download" data-fr>Télécharger</a><a href="#download" data-en>Download</a><a href="#download" data-es>Descargar</a><a href="#download" data-pt>Baixar</a></li>
-      </ul>
+      <span class="footer-copy">Wakfu Companion © 2026 — Développé par <strong>Noskro</strong></span>
     </div>
-    <p class="footer-legal" data-fr>WAKFU MMORPG : © 2022 Ankama Studio. Tous droits réservés. Ce site et son application "ChatDPT - Wakfu Companion" sont des créations non-officielles sans aucun lien avec Ankama.</p>
-    <p class="footer-legal" data-en>WAKFU MMORPG: © 2022 Ankama Studio. All rights reserved. This site and its application "ChatDPT - Wakfu Companion" are unofficial creations with no affiliation to Ankama.</p>
-    <p class="footer-legal" data-es>WAKFU MMORPG: © 2022 Ankama Studio. Todos los derechos reservados. Este sitio y su aplicación "ChatDPT - Wakfu Companion" son creaciones no oficiales sin ningún vínculo con Ankama.</p>
-    <p class="footer-legal" data-pt>WAKFU MMORPG: © 2022 Ankama Studio. Todos os direitos reservados. Este site e sua aplicação "ChatDPT - Wakfu Companion" são criações não oficiais sem qualquer vínculo com a Ankama.</p>
+    <p class="footer-legal" data-fr>WAKFU MMORPG : © 2022 Ankama Studio. Tous droits réservés. Ces sites et applications sont des créations non-officielles sans aucun lien avec Ankama.</p>
+    <p class="footer-legal" data-en>WAKFU MMORPG: © 2022 Ankama Studio. All rights reserved. These sites and applications are unofficial creations with no affiliation to Ankama.</p>
+    <p class="footer-legal" data-es>WAKFU MMORPG: © 2022 Ankama Studio. Todos los derechos reservados. Estos sitios y aplicaciones son creaciones no oficiales sin ningún vínculo con Ankama.</p>
+    <p class="footer-legal" data-pt>WAKFU MMORPG: © 2022 Ankama Studio. Todos os direitos reservados. Estes sites e aplicativos são criações não oficiais sem qualquer vínculo com a Ankama.</p>
   </footer>
 
   <script src="js/main.js"></script>

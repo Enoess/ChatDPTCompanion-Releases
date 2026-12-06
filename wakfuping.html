@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WakfuPing - Wakfu Companion</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <meta name="description" content="Soyez prévenu par une notification Windows quand quelqu'un vous mentionne avec @ dans le chat de Wakfu.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <img src="assets/wakfuping.png" alt="WakfuPing">
+        <span>WakfuPing</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">&#9776;</button>
+      <ul class="navbar-links" id="navbar-links">
+        <li><a href="index.html" data-fr>Accueil</a><a href="index.html" data-en>Home</a><a href="index.html" data-es>Inicio</a><a href="index.html" data-pt>Início</a></li>
+        <li><a href="dpsmeter.html">ChatDPT Companion</a></li>
+        <li><button class="lang-toggle" id="lang-toggle">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- WakfuPing -->
+  <section id="wakfuping">
+    <div class="section-inner">
+      <div class="product-header">
+        <img src="assets/wakfuping.png" alt="WakfuPing" class="product-logo">
+        <h2 class="section-title">Wakfu<span class="accent">Ping</span></h2>
+      <p class="section-subtitle" data-fr>Soyez prévenu quand on vous mentionne dans le chat.</p>
+      <p class="section-subtitle" data-en>Get notified when someone mentions you in chat.</p>
+      <p class="section-subtitle" data-es>Recibe un aviso cuando te mencionen en el chat.</p>
+      <p class="section-subtitle" data-pt>Seja avisado quando mencionarem você no chat.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#128276;</div>
+          <h3 data-fr>Notification Windows</h3>
+          <h3 data-en>Windows notification</h3>
+          <h3 data-es>Notificación de Windows</h3>
+          <h3 data-pt>Notificação do Windows</h3>
+          <p data-fr>Une notification et un son dès que quelqu'un écrit @VotrePseudo, même si le jeu n'est pas au premier plan.</p>
+          <p data-en>A notification and a sound as soon as someone writes @YourName, even when the game is not in the foreground.</p>
+          <p data-es>Una notificación y un sonido en cuanto alguien escribe @TuNombre, incluso si el juego no está en primer plano.</p>
+          <p data-pt>Uma notificação e um som assim que alguém escrever @SeuNome, mesmo com o jogo em segundo plano.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#127919;</div>
+          <h3 data-fr>Mentions partielles</h3>
+          <h3 data-en>Partial mentions</h3>
+          <h3 data-es>Menciones parciales</h3>
+          <h3 data-pt>Menções parciais</h3>
+          <p data-fr>@Nos suffit pour mentionner « Nos Phore ». Plusieurs pseudos, multi-compte et anti-spam intégrés.</p>
+          <p data-en>@Nos is enough to mention "Nos Phore". Multiple names, multi-account and anti-spam built in.</p>
+          <p data-es>@Nos basta para mencionar a "Nos Phore". Varios nombres, multicuenta y antispam integrados.</p>
+          <p data-pt>@Nos basta para mencionar "Nos Phore". Vários nomes, multiconta e antispam integrados.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128274;</div>
+          <h3 data-fr>Lecture seule</h3>
+          <h3 data-en>Read-only</h3>
+          <h3 data-es>Solo lectura</h3>
+          <h3 data-pt>Somente leitura</h3>
+          <p data-fr>Choix des canaux surveillés par cases à cocher. Seul le log du chat est lu : aucune donnée n'est envoyée.</p>
+          <p data-en>Pick the watched channels with checkboxes. Only the chat log is read: no data is sent anywhere.</p>
+          <p data-es>Elige los canales vigilados con casillas. Solo se lee el registro del chat: no se envía ningún dato.</p>
+          <p data-pt>Escolha os canais vigiados com caixas de seleção. Só o log do chat é lido: nenhum dado é enviado.</p>
+        </div>
+      </div>
+
+      <div class="download-box wakfuping-download">
+        <h3 data-fr>Télécharger WakfuPing</h3>
+        <h3 data-en>Download WakfuPing</h3>
+        <h3 data-es>Descargar WakfuPing</h3>
+        <h3 data-pt>Baixar WakfuPing</h3>
+        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-fr>&#11015; Télécharger v0.1.0 (.zip)</a>
+        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-en>&#11015; Download v0.1.0 (.zip)</a>
+        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-es>&#11015; Descargar v0.1.0 (.zip)</a>
+        <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-pt>&#11015; Baixar v0.1.0 (.zip)</a>
+        <div class="prereqs">
+          <span data-fr>Prérequis :</span>
+          <span data-en>Requirements:</span>
+          <span data-es>Requisitos:</span>
+          <span data-pt>Requisitos:</span>
+          <code>Windows 10/11</code> · <code>.NET 8 Desktop Runtime</code>
+        </div>
+        <div class="prereqs">
+          <span data-fr>Décompressez le .zip puis lancez WakfuPing.exe.</span>
+          <span data-en>Unzip, then run WakfuPing.exe.</span>
+          <span data-es>Descomprime el .zip y ejecuta WakfuPing.exe.</span>
+          <span data-pt>Descompacte o .zip e execute WakfuPing.exe.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">WakfuPing © 2026 — Développé par <strong>Noskro</strong></span>
+      <ul class="footer-links">
+        <li><a href="index.html" data-fr>Accueil</a><a href="index.html" data-en>Home</a><a href="index.html" data-es>Inicio</a><a href="index.html" data-pt>Início</a></li>
+        <li><a href="dpsmeter.html">ChatDPT Companion</a></li>
+      </ul>
+    </div>
+    <p class="footer-legal" data-fr>WAKFU MMORPG : © 2022 Ankama Studio. Tous droits réservés. Ce site et l'application WakfuPing sont des créations non-officielles sans aucun lien avec Ankama.</p>
+    <p class="footer-legal" data-en>WAKFU MMORPG: © 2022 Ankama Studio. All rights reserved. This site and the WakfuPing application are unofficial creations with no affiliation to Ankama.</p>
+    <p class="footer-legal" data-es>WAKFU MMORPG: © 2022 Ankama Studio. Todos los derechos reservados. Este sitio y la aplicación WakfuPing son creaciones no oficiales sin ningún vínculo con Ankama.</p>
+    <p class="footer-legal" data-pt>WAKFU MMORPG: © 2022 Ankama Studio. Todos os direitos reservados. Este site e o aplicativo WakfuPing são criações não oficiais sem qualquer vínculo com a Ankama.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
