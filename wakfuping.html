@@ -18,6 +18,9 @@
       </a>
       <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">&#9776;</button>
       <ul class="navbar-links" id="navbar-links">
+        <li><a href="#features" data-fr>Fonctionnalités</a><a href="#features" data-en>Features</a><a href="#features" data-es>Funciones</a><a href="#features" data-pt>Funcionalidades</a></li>
+        <li><a href="#how-it-works" data-fr>Comment ça marche</a><a href="#how-it-works" data-en>How it works</a><a href="#how-it-works" data-es>Cómo funciona</a><a href="#how-it-works" data-pt>Como funciona</a></li>
+        <li><a href="#download" data-fr>Télécharger</a><a href="#download" data-en>Download</a><a href="#download" data-es>Descargar</a><a href="#download" data-pt>Baixar</a></li>
         <li><a href="index.html" data-fr>Accueil</a><a href="index.html" data-en>Home</a><a href="index.html" data-es>Inicio</a><a href="index.html" data-pt>Início</a></li>
         <li><a href="dpsmeter.html">ChatDPT Companion</a></li>
         <li><button class="lang-toggle" id="lang-toggle">EN</button></li>
@@ -25,17 +28,40 @@
     </div>
   </nav>
 
-  <!-- WakfuPing -->
-  <section id="wakfuping">
+  <!-- Hero Background (fixed) -->
+  <div class="hero-bg"></div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <img src="assets/wakfuping.png" alt="WakfuPing" class="hero-logo">
+      <h1>Wakfu<span>Ping</span></h1>
+      <p class="tagline" data-fr>Soyez prévenu dès qu'on vous mentionne dans le chat de Wakfu, même quand le jeu est en arrière-plan.</p>
+      <p class="tagline" data-en>Get notified as soon as someone mentions you in Wakfu chat, even with the game in the background.</p>
+      <p class="tagline" data-es>Recibe un aviso en cuanto te mencionen en el chat de Wakfu, incluso con el juego en segundo plano.</p>
+      <p class="tagline" data-pt>Seja avisado assim que mencionarem você no chat do Wakfu, mesmo com o jogo em segundo plano.</p>
+    </div>
+  </section>
+
+  <!-- Hero actions (fixed, clickable) -->
+  <div class="hero-actions-fixed">
+    <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-fr>&#11015; Télécharger v0.1.0</a>
+    <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-en>&#11015; Download v0.1.0</a>
+    <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-es>&#11015; Descargar v0.1.0</a>
+    <a href="https://github.com/Enoess/WakfuPing-Releases/releases/download/v0.1.0/WakfuPing-0.1.0-win-x64.zip" class="btn btn-primary" data-pt>&#11015; Baixar v0.1.0</a>
+  </div>
+
+  <!-- Features -->
+  <section id="features">
     <div class="section-inner">
-      <div class="product-header">
-        <img src="assets/wakfuping.png" alt="WakfuPing" class="product-logo">
-        <h2 class="section-title">Wakfu<span class="accent">Ping</span></h2>
-      <p class="section-subtitle" data-fr>Soyez prévenu quand on vous mentionne dans le chat.</p>
-      <p class="section-subtitle" data-en>Get notified when someone mentions you in chat.</p>
-      <p class="section-subtitle" data-es>Recibe un aviso cuando te mencionen en el chat.</p>
-      <p class="section-subtitle" data-pt>Seja avisado quando mencionarem você no chat.</p>
-      </div>
+      <h2 class="section-title" data-fr>Fonctionnalités</h2>
+      <h2 class="section-title" data-en>Features</h2>
+      <h2 class="section-title" data-es>Funciones</h2>
+      <h2 class="section-title" data-pt>Funcionalidades</h2>
+      <p class="section-subtitle" data-fr>Ne ratez plus un appel en jeu.</p>
+      <p class="section-subtitle" data-en>Never miss a call in game again.</p>
+      <p class="section-subtitle" data-es>No te pierdas más ninguna llamada en el juego.</p>
+      <p class="section-subtitle" data-pt>Nunca mais perca uma chamada no jogo.</p>
 
       <div class="features-grid">
         <div class="feature-card">
@@ -74,8 +100,65 @@
           <p data-pt>Escolha os canais vigiados com caixas de seleção. Só o log do chat é lido: nenhum dado é enviado.</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="download-box wakfuping-download">
+  <!-- How It Works -->
+  <section id="how-it-works">
+    <div class="section-inner">
+      <h2 class="section-title" data-fr>Comment ça marche</h2>
+      <h2 class="section-title" data-en>How it works</h2>
+      <h2 class="section-title" data-es>Cómo funciona</h2>
+      <h2 class="section-title" data-pt>Como funciona</h2>
+      <p class="section-subtitle" data-fr>Trois étapes simples pour être prévenu.</p>
+      <p class="section-subtitle" data-en>Three simple steps to get notified.</p>
+      <p class="section-subtitle" data-es>Tres simples pasos para recibir avisos.</p>
+      <p class="section-subtitle" data-pt>Três passos simples para ser avisado.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3 data-fr>Entrez vos pseudos</h3>
+          <h3 data-en>Enter your names</h3>
+          <h3 data-es>Introduce tus nombres</h3>
+          <h3 data-pt>Digite seus nomes</h3>
+          <p data-fr>Renseignez vos pseudos, séparés par des virgules. Le fichier de log du chat est détecté automatiquement.</p>
+          <p data-en>Enter your character names, separated by commas. The chat log file is detected automatically.</p>
+          <p data-es>Introduce tus nombres separados por comas. El archivo de registro del chat se detecta automáticamente.</p>
+          <p data-pt>Digite seus nomes separados por vírgulas. O arquivo de log do chat é detectado automaticamente.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3 data-fr>Choisissez vos canaux</h3>
+          <h3 data-en>Pick your channels</h3>
+          <h3 data-es>Elige tus canales</h3>
+          <h3 data-pt>Escolha seus canais</h3>
+          <p data-fr>Cochez les canaux à surveiller (Guilde, Groupe, Privé…), puis cliquez sur « Enregistrer et surveiller ».</p>
+          <p data-en>Tick the channels to watch (Guild, Group, Private…), then click "Enregistrer et surveiller".</p>
+          <p data-es>Marca los canales a vigilar (Gremio, Grupo, Privado…) y pulsa « Enregistrer et surveiller ».</p>
+          <p data-pt>Marque os canais a vigiar (Guilda, Grupo, Privado…) e clique em « Enregistrer et surveiller ».</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3 data-fr>Jouez tranquille</h3>
+          <h3 data-en>Play in peace</h3>
+          <h3 data-es>Juega tranquilo</h3>
+          <h3 data-pt>Jogue tranquilo</h3>
+          <p data-fr>Dès qu'on écrit @VotrePseudo, WakfuPing affiche une notification Windows et joue un son.</p>
+          <p data-en>As soon as someone writes @YourName, WakfuPing shows a Windows notification and plays a sound.</p>
+          <p data-es>En cuanto alguien escribe @TuNombre, WakfuPing muestra una notificación de Windows y emite un sonido.</p>
+          <p data-pt>Assim que alguém escrever @SeuNome, o WakfuPing mostra uma notificação do Windows e toca um som.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section id="download">
+    <div class="section-inner">
+      <div class="download-box">
         <h3 data-fr>Télécharger WakfuPing</h3>
         <h3 data-en>Download WakfuPing</h3>
         <h3 data-es>Descargar WakfuPing</h3>
@@ -100,8 +183,7 @@
       </div>
     </div>
   </section>
-
-
+  <!-- Footer -->
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-copy">WakfuPing © 2026 — Développé par <strong>Noskro</strong></span>
