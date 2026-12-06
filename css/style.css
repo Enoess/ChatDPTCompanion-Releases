@@ -616,3 +616,44 @@ section {
     justify-content: center;
   }
 }
+
+/* --- WakfuPing : en-tête de produit distinct --- */
+#wakfuping {
+  padding-top: 5rem;
+  background: linear-gradient(180deg, var(--bg-secondary) 0, var(--bg-primary) 220px);
+  border-top: 2px solid var(--cyan-dim);
+}
+
+#wakfuping .product-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#wakfuping .product-header .section-subtitle {
+  margin-bottom: 0;
+}
+
+#wakfuping .product-badge {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  padding: 0.25rem 0.9rem;
+  border: 1px solid var(--cyan-dim);
+  border-radius: 999px;
+  color: var(--cyan);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#wakfuping .product-logo {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1rem;
+  border-radius: 14px;
+  box-shadow: 0 0 40px var(--cyan-glow);
+}
+
+#wakfuping .product-header .section-title {
+  font-size: 2.6rem;
+}
