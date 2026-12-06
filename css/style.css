@@ -486,6 +486,24 @@ section {
   font-size: 0.82rem;
 }
 
+/* --- WakfuPing --- */
+#wakfuping {
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  z-index: 1;
+}
+
+#wakfuping .section-title .accent {
+  color: var(--cyan);
+}
+
+#wakfuping .wakfuping-download {
+  margin-top: 3rem;
+  text-align: center;
+}
+
 /* --- Footer --- */
 .footer {
   background: var(--bg-secondary);
