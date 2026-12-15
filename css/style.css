@@ -305,6 +305,10 @@ section {
   gap: 1.5rem;
 }
 
+.features-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .feature-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -586,7 +590,8 @@ section {
     font-size: 1rem;
   }
 
-  .features-grid {
+  .features-grid,
+  .features-grid.features-grid-2 {
     grid-template-columns: 1fr;
   }
 
